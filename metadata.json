@@ -1,0 +1,6 @@
+{
+  "name": "RushPrint",
+  "description": "Rapid hyperlocal document printing, customization, shop localization, and pickup tracking for students and professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
